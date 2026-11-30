@@ -31,7 +31,7 @@
       <main class="doc">
         <a class="back" href="/recibo-certo/">&larr; Recibo Certo</a>
         <h1>Política de privacidade do Recibo Certo</h1>
-        <p class="updated">Última atualização: 25 de novembro de 2026</p>
+        <p class="updated">Última atualização: 29 de novembro de 2026</p>
 
         <p>
           O Recibo Certo é um aplicativo para Android que emite recibos,
@@ -45,9 +45,12 @@
         <p>
           O Recibo Certo funciona sem cadastro e sem conta. Tudo o que você
           digita fica no seu aparelho: não existe servidor próprio do
-          aplicativo, e nesta versão ele não tem anúncios, analytics nem
-          relatórios de erro. Ele só usa a internet para buscar os dados de um
-          CNPJ ou de um CEP, quando você pede.
+          aplicativo, e nesta versão ele não tem anúncios. Para corrigir falhas
+          e saber quais funções são mais usadas, ele envia dados de uso e de
+          erros ao Google (Firebase), sem o conteúdo dos seus documentos, e
+          você pode desligar esse envio a qualquer momento. Fora isso, ele só
+          usa a internet para buscar os dados de um CNPJ ou de um CEP, quando
+          você pede.
         </p>
 
         <h2>Dados que o aplicativo guarda no aparelho</h2>
@@ -89,6 +92,56 @@
           ligar, grava na pasta que você escolheu. O arquivo contém os seus
           dados e os dos seus clientes: guarde-o em um lugar seguro. O
           desenvolvedor não recebe cópia dele.
+        </p>
+
+        <h2>Dados de uso e erros</h2>
+        <p>
+          O aplicativo usa o <strong>Firebase Analytics</strong> e o
+          <strong>Firebase Crashlytics</strong>, serviços do Google, para saber
+          quais funções são usadas e para corrigir falhas. São enviados:
+        </p>
+        <ul>
+          <li>
+            <strong>Ações no aplicativo:</strong> o tipo do que foi feito, por
+            exemplo "emitiu um recibo", "enviou pelo WhatsApp", "registrou um
+            pagamento em Pix" ou "aprovou um orçamento", as telas abertas, as
+            funções usadas (como importar da agenda ou buscar um CNPJ, sem o
+            número buscado) e escolhas como "usou logo" ou "parcelado", com
+            quantidades em faixas (por exemplo, "de 2 a 5 itens").
+          </li>
+          <li>
+            <strong>Erros:</strong> quando algo falha, a parte do código onde
+            aconteceu, a mensagem técnica do erro (sem números e e-mails) e as
+            últimas telas abertas.
+          </li>
+          <li>
+            <strong>Aparelho e identificadores:</strong> modelo, versão do
+            Android e do aplicativo, idioma, região aproximada (calculada pelo
+            Google a partir do endereço IP), um identificador da instalação e o
+            ID de publicidade do Android.
+          </li>
+          <li>
+            <strong>Plano e perfil:</strong> se você usa o plano grátis ou um
+            plano pago, se está conectado a uma conta, o ramo de atividade que
+            você escolheu (por exemplo, "Beleza e estética"), o modelo de
+            documento e o tema do aplicativo, e se há logo, chave Pix e backup
+            automático configurados (só sim ou não).
+          </li>
+        </ul>
+        <p>
+          <strong>Nunca são enviados</strong> o conteúdo dos documentos, nomes,
+          CPF ou CNPJ, telefones, e-mails, endereços, valores ou descrições,
+          seus ou dos seus clientes. O Google trata esses dados como prestador
+          de serviço, em servidores que podem ficar fora do Brasil, conforme a
+          <a href="https://firebase.google.com/support/privacy" rel="noopener"
+            >política de privacidade do Firebase</a
+          >. Os dados de uso ficam guardados por até 14 meses.
+        </p>
+        <p>
+          <strong>Como desligar:</strong> no aplicativo, em Mais, desligue
+          "Enviar dados de uso e erros". A partir daí, nada mais é enviado. Você
+          também pode redefinir ou excluir o ID de publicidade nas
+          configurações do Android.
         </p>
 
         <h2>Conexões com a internet</h2>
@@ -137,12 +190,16 @@
         <ul>
           <li>Não exige login, cadastro nem perfil de usuário.</li>
           <li>
-            Não usa anúncios, analytics, relatórios de erro ou rastreamento.
+            Não usa anúncios nem rastreia você em outros aplicativos ou sites.
+          </li>
+          <li>
+            Não envia o conteúdo dos documentos nem dados dos seus clientes nos
+            dados de uso e erros.
           </li>
           <li>
             Não vende nem compartilha os seus dados ou os dos seus clientes com
-            o desenvolvedor ou com terceiros, além dos serviços listados acima,
-            nos momentos descritos.
+            o desenvolvedor ou com terceiros. Só os serviços listados acima
+            recebem dados, nos momentos e da forma descritos.
           </li>
         </ul>
 
@@ -166,7 +223,9 @@
           Não guardamos dados pessoais seus ou dos seus clientes em servidores
           nossos: tudo fica no seu aparelho, e você pode corrigir ou apagar
           qualquer informação pelo próprio aplicativo, ou apagar tudo
-          desinstalando-o. Os serviços de terceiros citados acima seguem as
+          desinstalando-o. O envio de dados de uso e erros pode ser desligado
+          em Mais; para pedir a exclusão do que já foi enviado, escreva para o
+          contato abaixo. Os serviços de terceiros citados acima seguem as
           próprias políticas de privacidade. Para dúvidas ou qualquer
           solicitação, escreva para
           <a href="mailto:contato@bitdevs.cloud">contato@bitdevs.cloud</a>.
