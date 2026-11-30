@@ -31,7 +31,7 @@
       <main class="doc">
         <a class="back" href="/recibo-certo/">&larr; Recibo Certo</a>
         <h1>Política de privacidade do Recibo Certo</h1>
-        <p class="updated">Última atualização: 29 de novembro de 2026</p>
+        <p class="updated">Última atualização: 30 de novembro de 2026</p>
 
         <p>
           O Recibo Certo é um aplicativo para Android que emite recibos,
@@ -43,14 +43,16 @@
 
         <h2>Resumo</h2>
         <p>
-          O Recibo Certo funciona sem cadastro e sem conta. Tudo o que você
-          digita fica no seu aparelho: não existe servidor próprio do
-          aplicativo, e nesta versão ele não tem anúncios. Para corrigir falhas
-          e saber quais funções são mais usadas, ele envia dados de uso e de
-          erros ao Google (Firebase), sem o conteúdo dos seus documentos, e
-          você pode desligar esse envio a qualquer momento. Fora isso, ele só
-          usa a internet para buscar os dados de um CNPJ ou de um CEP, quando
-          você pede.
+          O Recibo Certo funciona sem cadastro e sem conta. Sem conta, tudo o
+          que você digita fica só no seu aparelho. Se quiser, você pode criar
+          uma conta, que é opcional, para guardar uma cópia dos seus dados na
+          nuvem e levá-los para outro celular. Nesta versão o aplicativo não
+          tem anúncios. Para corrigir falhas e saber quais funções são mais
+          usadas, ele envia dados de uso e de erros ao Google, sem o
+          conteúdo dos seus documentos, e você pode desligar esse envio a
+          qualquer momento. Fora isso, ele só usa a internet para buscar os
+          dados de um CNPJ ou de um CEP, quando você pede, e, se você tiver
+          conta, para manter a cópia na nuvem em dia.
         </p>
 
         <h2>Dados que o aplicativo guarda no aparelho</h2>
@@ -77,8 +79,10 @@
           </li>
         </ul>
         <p>
-          Esses dados ficam no armazenamento interno do aplicativo e não são
-          enviados para o desenvolvedor. Um documento excluído vai para a
+          Esses dados ficam no armazenamento interno do aplicativo. Sem conta,
+          eles não são enviados para o desenvolvedor; com conta, uma cópia vai
+          para a nuvem, como explicado em "Conta e cópia na nuvem". Um
+          documento excluído vai para a
           lixeira do aplicativo e é apagado de vez depois de 30 dias.
           Desinstalar o aplicativo ou limpar os dados dele nas configurações do
           Android apaga tudo.
@@ -94,11 +98,71 @@
           desenvolvedor não recebe cópia dele.
         </p>
 
+        <h2>Conta e cópia na nuvem (opcional)</h2>
+        <p>
+          A conta só existe se você criar uma, em Mais › Conta e nuvem. Com
+          ela, o aplicativo guarda uma cópia dos seus dados na nuvem e a mantém
+          em dia sempre que há internet, para você não perder nada se trocar
+          ou perder o celular.
+        </p>
+        <ul>
+          <li>
+            <strong>Como entrar:</strong> com a sua conta Google (o Google
+            informa ao aplicativo o seu nome e o seu e-mail) ou com o seu e-mail
+            e um código de 6 dígitos que enviamos para ele. Não há senha.
+          </li>
+          <li>
+            <strong>O que vai para a nuvem:</strong> o e-mail e o nome da conta,
+            os dados da sua empresa (com a logo e a assinatura), os clientes, os
+            documentos, o catálogo e a numeração. As fotos das ordens de serviço
+            só vão se você ligar essa opção na tela da conta.
+          </li>
+          <li>
+            <strong>Onde fica:</strong> em servidores de provedores de nuvem
+            contratados pelo desenvolvedor, que tratam os dados só para prestar
+            esse serviço. O e-mail com o código de acesso também sai por um
+            desses provedores, que recebe só o seu endereço de e-mail e o
+            código. Alguns deles podem tratar dados fora do Brasil, com as
+            garantias exigidas pela LGPD.
+          </li>
+          <li>
+            <strong>Proteção:</strong> os dados viajam criptografados, cada
+            conta só consegue ler e alterar os próprios dados, e a sessão da
+            conta fica guardada de forma criptografada no aparelho.
+          </li>
+          <li>
+            <strong>Para quê:</strong> só para guardar a cópia e devolvê-la a
+            você, neste ou em outro aparelho. Os dados da nuvem não são usados
+            para anúncios nem compartilhados com ninguém.
+          </li>
+          <li>
+            <strong>Por quanto tempo:</strong> enquanto a conta existir. Na
+            cópia da nuvem, um documento excluído fica marcado como excluído,
+            sem aparecer em lugar nenhum, e é apagado de vez quando a conta é
+            excluída.
+          </li>
+        </ul>
+        <p>
+          Sair da conta, na mesma tela, desliga a cópia neste aparelho. Você
+          escolhe se os dados continuam no celular ou são apagados dele; na
+          nuvem, eles continuam guardados até você excluir a conta.
+        </p>
+
+        <h2>Excluir a conta</h2>
+        <p>
+          No aplicativo, em Mais › Conta e nuvem › Excluir conta. A conta é
+          desativada na hora e, em até 15 dias, ela e tudo o que está na nuvem
+          são apagados para sempre. Os dados que estão no seu celular continuam
+          lá, e o aplicativo segue funcionando sem conta. Também dá para pedir
+          sem o aplicativo: veja
+          <a href="/recibo-certo/excluir-conta.html">Excluir sua conta</a>.
+        </p>
+
         <h2>Dados de uso e erros</h2>
         <p>
-          O aplicativo usa o <strong>Firebase Analytics</strong> e o
-          <strong>Firebase Crashlytics</strong>, serviços do Google, para saber
-          quais funções são usadas e para corrigir falhas. São enviados:
+          O aplicativo usa o <strong>serviço de estatísticas e relatórios de
+          erro do Google</strong> para saber quais funções são usadas e para
+          corrigir falhas. São enviados:
         </p>
         <ul>
           <li>
@@ -133,8 +197,8 @@
           CPF ou CNPJ, telefones, e-mails, endereços, valores ou descrições,
           seus ou dos seus clientes. O Google trata esses dados como prestador
           de serviço, em servidores que podem ficar fora do Brasil, conforme a
-          <a href="https://firebase.google.com/support/privacy" rel="noopener"
-            >política de privacidade do Firebase</a
+          <a href="https://policies.google.com/privacy" rel="noopener"
+            >política de privacidade do Google</a
           >. Os dados de uso ficam guardados por até 14 meses.
         </p>
         <p>
@@ -147,9 +211,15 @@
         <h2>Conexões com a internet</h2>
         <ul>
           <li>
-            <strong>BrasilAPI</strong> (brasilapi.com.br): quando você digita um
-            CNPJ ou um CEP, o aplicativo consulta esse serviço público para
-            preencher a razão social e o endereço. Ele recebe o seu endereço IP
+            <strong>Conta e nuvem</strong> (só se você criar uma conta): os
+            provedores que guardam a cópia e enviam o código de acesso, e o
+            Google, se você entrar com ele, como explicado em "Conta e cópia na
+            nuvem".
+          </li>
+          <li>
+            <strong>Serviço público de consulta de CNPJ e CEP:</strong> quando
+            você digita um CNPJ ou um CEP, o aplicativo consulta esse serviço
+            para preencher a razão social e o endereço. Ele recebe o seu endereço IP
             e o número consultado, nada além disso.
           </li>
           <li>
@@ -188,7 +258,7 @@
 
         <h2>O que o aplicativo não faz</h2>
         <ul>
-          <li>Não exige login, cadastro nem perfil de usuário.</li>
+          <li>Não exige login nem cadastro: a conta é opcional, e o aplicativo funciona inteiro sem ela.</li>
           <li>
             Não usa anúncios nem rastreia você em outros aplicativos ou sites.
           </li>
@@ -205,11 +275,9 @@
 
         <h2>Recursos futuros</h2>
         <p>
-          Estão previstos uma conta opcional, com cópia dos dados na nuvem para
-          trocar de aparelho, assinaturas pagas pela Google Play e um banner de
+          Estão previstos assinaturas pagas pela Google Play e um banner de
           anúncio no plano grátis. Quando algum deles entrar no aplicativo, esta
-          política será atualizada antes, explicando o que muda. A conta
-          continuará opcional.
+          política será atualizada antes, explicando o que muda.
         </p>
 
         <h2>Crianças</h2>
@@ -220,12 +288,14 @@
 
         <h2>Seus direitos</h2>
         <p>
-          Não guardamos dados pessoais seus ou dos seus clientes em servidores
-          nossos: tudo fica no seu aparelho, e você pode corrigir ou apagar
+          Sem conta, não guardamos dados pessoais seus ou dos seus clientes em
+          servidores: tudo fica no seu aparelho, e você pode corrigir ou apagar
           qualquer informação pelo próprio aplicativo, ou apagar tudo
-          desinstalando-o. O envio de dados de uso e erros pode ser desligado
-          em Mais; para pedir a exclusão do que já foi enviado, escreva para o
-          contato abaixo. Os serviços de terceiros citados acima seguem as
+          desinstalando-o. Com conta, as correções que você faz no aplicativo
+          vão para a cópia da nuvem, e excluir a conta apaga a cópia inteira
+          (veja "Excluir a conta"). O envio de dados de uso e erros pode ser
+          desligado em Mais. Para pedir acesso aos seus dados ou a exclusão do
+          que já foi enviado, escreva para o contato abaixo. Os serviços de terceiros citados acima seguem as
           próprias políticas de privacidade. Para dúvidas ou qualquer
           solicitação, escreva para
           <a href="mailto:contato@bitdevs.cloud">contato@bitdevs.cloud</a>.
