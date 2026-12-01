@@ -49,11 +49,13 @@
         <h2>Resumo</h2>
         <p>
           O aplicativo não tem cadastro, não cria conta e não envia para lugar
-          nenhum o texto que você imprime. Só há três situações em que dados
-          saem do aparelho: o serviço de anúncios do Google, a compra do
-          Premium pela Google Play e o formulário de sugestões e pedidos, que
-          só envia algo quando você mesmo escreve e toca em enviar. As três
-          estão descritas abaixo.
+          nenhum o texto que você imprime. Só há quatro situações em que dados
+          saem do aparelho: o serviço de anúncios do Google, as estatísticas de
+          uso (Google Analytics para Firebase), que registram como o aplicativo
+          é usado mas nunca o conteúdo impresso, a compra do Premium pela Google
+          Play e o formulário de sugestões e pedidos, que só envia algo quando
+          você mesmo escreve e toca em enviar. As quatro estão descritas
+          abaixo.
         </p>
 
         <h2>Dados que o aplicativo trata</h2>
@@ -63,7 +65,9 @@
             edição (rascunho), os modelos que você salvar, o histórico das
             últimas impressões e o contador de numeração ficam gravados só no
             armazenamento interno do aplicativo, para você não perder o trabalho
-            ao fechar o app. Nada disso é transmitido pela internet.
+            ao fechar o app. Nada disso é transmitido pela internet: as
+            estatísticas de uso registram só o tipo do documento, nunca o
+            conteúdo (veja abaixo).
           </li>
           <li>
             <strong>Imagens:</strong> quando você adiciona uma imagem, ela é
@@ -76,8 +80,9 @@
             <strong>Impressoras pareadas:</strong> o nome e o endereço das
             impressoras Bluetooth já pareadas no seu Android são lidos para
             montar a lista de escolha. Só a impressora que você escolher fica
-            gravada no aparelho, para ser lembrada na próxima vez; nada é
-            enviado.
+            gravada no aparelho, para ser lembrada na próxima vez. O nome do
+            modelo dela (como "MPT-II") vai nas estatísticas de uso; o endereço
+            Bluetooth nunca é enviado.
           </li>
           <li>
             <strong>Preferências:</strong> largura do papel, idioma e demais
@@ -117,6 +122,85 @@
           <a href="https://policies.google.com/technologies/partner-sites"
             >políticas do Google para parceiros</a
           >.
+        </p>
+
+        <h2>Estatísticas de uso (Google Analytics para Firebase)</h2>
+        <p>
+          Para entender onde as pessoas encontram dificuldade (por exemplo, uma
+          impressora que não responde) e para medir os resultados dos anúncios
+          que divulgam o próprio aplicativo, ele envia estatísticas de uso ao
+          Google Analytics para Firebase. São enviados:
+        </p>
+        <ul>
+          <li>
+            <strong>Uso do aplicativo:</strong> quando ele é aberto pela
+            primeira vez e a cada uso, quais abas você visita, se a permissão de
+            Bluetooth foi concedida, quantas impressoras pareadas aparecem na
+            lista (só a quantidade, nunca os nomes dos aparelhos), a escolha da
+            impressora (o nome do modelo e se ela respondeu) e se você usa o
+            Premium.
+          </li>
+          <li>
+            <strong>Arquivos compartilhados com o aplicativo:</strong> o tipo
+            (PDF, imagem ou texto), o número de páginas do PDF e se ele pôde ser
+            lido. O arquivo em si não sai do aparelho.
+          </li>
+          <li>
+            <strong>Premium e ofertas:</strong> quando a tela do Premium é
+            aberta e por qual recurso, o plano escolhido e se a compra foi
+            concluída, cancelada ou deu erro (o valor pago vem da Google Play,
+            ligada ao Google Analytics), e quando uma oferta do aplicativo é
+            exibida ou tocada.
+          </li>
+          <li>
+            <strong>Anúncios exibidos:</strong> na versão gratuita, o Google
+            AdMob informa ao Google Analytics os anúncios exibidos e quanto cada
+            um rendeu, para sabermos se o aplicativo se paga.
+          </li>
+          <li>
+            <strong>Cada impressão:</strong> de onde ela saiu (editor, arquivo
+            compartilhado, modelos, histórico, página de teste ou o "Imprimir"
+            do Android), a largura do
+            papel, o número de cópias e de blocos e quais tipos de bloco o
+            documento tem (imagem, QR Code, código de barras, colunas, campos
+            automáticos), só como sim ou não. Quando a impressão falha, vai o
+            código do erro.
+          </li>
+          <li>
+            <strong>Dados técnicos:</strong> um identificador aleatório da
+            instalação, criado pelo Firebase, marca e modelo do aparelho,
+            versão do Android e do aplicativo, idioma, região aproximada
+            (estimada pelo Google a partir do endereço IP) e, quando disponível,
+            o identificador de publicidade do aparelho, usado para saber se a
+            instalação veio de um anúncio do aplicativo. O Google também
+            registra automaticamente quando o aplicativo é desinstalado.
+          </li>
+        </ul>
+        <p>
+          <strong>Nunca são enviados</strong> o texto, as imagens, os PDFs, o
+          conteúdo dos QR Codes e dos códigos de barras, as respostas dos campos
+          que o aplicativo pergunta na hora de imprimir nem o endereço
+          Bluetooth da impressora.
+        </p>
+        <p>
+          <strong>Para quê:</strong> melhorar o aplicativo e saber quais
+          anúncios trazem pessoas que de fato conseguem imprimir. Para isso, o
+          Google Analytics é ligado à nossa conta do Google Ads só para contar
+          instalações e primeiras impressões, com a publicidade personalizada
+          desligada; as demais opções de compartilhamento de dados do Google
+          Analytics com o Google também estão desligadas. Esses dados não são
+          usados para mostrar anúncios personalizados nem vendidos. O Google
+          atua como prestador de serviço, e os
+          dados ficam guardados no Google Analytics por 2 meses. O tratamento
+          segue a
+          <a href="https://policies.google.com/privacy"
+            >Política de Privacidade do Google</a
+          >.
+        </p>
+        <p>
+          <strong>Base legal:</strong> o nosso legítimo interesse em manter o
+          aplicativo funcionando e em medir a sua divulgação (art. 7º, IX, da
+          LGPD), com dados que não identificam você pelo nome.
         </p>
 
         <h2>Premium (compras pela Google Play)</h2>
@@ -202,9 +286,10 @@
         <h2>Internet</h2>
         <p>
           A permissão de acesso à internet é usada para carregar os anúncios,
-          para falar com a Google Play no caso do Premium e para o formulário de
-          sugestões (envio e consulta de respostas), quando você o utiliza. A
-          impressão em si funciona sem conexão.
+          para enviar as estatísticas de uso, para falar com a Google Play no
+          caso do Premium e para o formulário de sugestões (envio e consulta de
+          respostas), quando você o utiliza. A impressão em si funciona sem
+          conexão.
         </p>
 
         <h2>O que o aplicativo não faz</h2>
@@ -215,7 +300,10 @@
             que você mesmo escolher.
           </li>
           <li>Não tem login, cadastro nem perfil de usuário.</li>
-          <li>Não usa analytics, rastreamento próprio ou relatórios de uso.</li>
+          <li>
+            Não envia o conteúdo do que você imprime: as estatísticas de uso
+            registram só o tipo de documento, como descrito acima.
+          </li>
           <li>
             Não vende dados e não os compartilha com terceiros, além dos
             serviços do Google descritos acima.
@@ -232,15 +320,16 @@
         <h2>Seus direitos</h2>
         <p>
           Se você nunca usou o formulário de sugestões, não guardamos nenhum
-          dado pessoal seu: desinstalar o aplicativo remove tudo o que ele
-          mantinha no aparelho. Se você enviou uma mensagem, pode pedir a
+          dado que identifique você: desinstalar o aplicativo remove tudo o que
+          ele mantinha no aparelho e interrompe o envio das estatísticas de uso,
+          que o Google apaga ao fim do prazo de guarda. Se você enviou uma mensagem, pode pedir a
           qualquer momento para confirmar, acessar, corrigir ou excluir o que
           recebemos; como não há cadastro, informe a data aproximada do envio e,
           se tiver incluído, o contato usado, para localizarmos a mensagem. Você
           também pode fazer esse pedido respondendo na própria conversa, em
           "Minhas mensagens", enquanto ela estiver aberta. Pedidos relativos aos
-          dados tratados pelos serviços de anúncios e de pagamento devem ser
-          dirigidos ao Google. Para dúvidas ou qualquer solicitação, escreva
+          dados tratados pelos serviços de anúncios, de estatísticas e de
+          pagamento devem ser dirigidos ao Google. Para dúvidas ou qualquer solicitação, escreva
           para
           <a href="mailto:matheus.dev3000@gmail.com"
             >matheus.dev3000@gmail.com</a
