@@ -70,6 +70,17 @@
             conteúdo (veja abaixo).
           </li>
           <li>
+            <strong>Recibos, etiquetas, empresa e clientes:</strong> os dados
+            da sua empresa (nome, documento, telefone, endereço, chave Pix e
+            logo) e dos clientes que você cadastrar ficam gravados só no
+            armazenamento interno do aplicativo, para preencher recibos e
+            etiquetas. Nada disso é enviado pela internet nem às estatísticas
+            de uso, que registram só que um recibo ou uma etiqueta foi
+            impresso, sem nomes, documentos nem valores. O QR Code do Pix é
+            montado dentro do aparelho, sem consultar o banco nem outro
+            serviço.
+          </li>
+          <li>
             <strong>Imagens:</strong> quando você adiciona uma imagem, ela é
             escolhida pelo seletor de fotos do próprio Android, que dá acesso só
             à foto escolhida, sem permissão para a galeria inteira. Uma cópia
@@ -92,7 +103,16 @@
         <p>
           Tudo isso é apagado ao desinstalar o aplicativo ou limpar os dados
           dele nas configurações do Android. O aplicativo não faz backup desses
-          dados na nuvem.
+          dados em servidores próprios.
+        </p>
+        <p>
+          <strong>Backup:</strong> se você usar o backup (recurso Premium), o
+          aplicativo gera um arquivo com a empresa, os clientes, os modelos, o
+          histórico e as imagens usadas, e grava esse arquivo só onde você
+          escolher: uma pasta do aparelho, um aplicativo de nuvem que você
+          selecionar (como o Google Drive) ou o que você escolher em
+          "Enviar para…". O desenvolvedor não recebe esse arquivo. Restaurar
+          lê só o arquivo que você escolher.
         </p>
         <p>
           O QR Code é gerado dentro do próprio aparelho, sem consultar nenhum
@@ -109,19 +129,35 @@
 
         <h2>Anúncios (Google AdMob)</h2>
         <p>
-          Na versão gratuita, o aplicativo exibe anúncios do Google AdMob (um
-          banner e, de vez em quando, um anúncio de tela cheia). Para
-          veicular e medir esses anúncios, o Google pode tratar o identificador
-          de publicidade do aparelho (Advertising ID), informações do
-          dispositivo e dados de exibição dos anúncios. Antes de carregar
-          qualquer anúncio, o aplicativo apresenta o formulário de consentimento
-          do Google (UMP), e a exibição de anúncios personalizados depende da
-          sua escolha. Você pode redefinir ou limpar o identificador de
-          publicidade a qualquer momento nas configurações do Android. Detalhes
-          sobre esse tratamento estão em
+          Na versão gratuita, o aplicativo exibe anúncios pelo Google AdMob
+          (banners, anúncios no meio dos formulários de recibo e de etiqueta e,
+          de vez em quando, um anúncio de tela cheia). Para veicular e medir
+          esses anúncios, o Google pode tratar o identificador de publicidade
+          do aparelho (Advertising ID), informações do dispositivo e dados de
+          exibição dos anúncios. Antes de carregar qualquer anúncio, o
+          aplicativo apresenta o formulário de consentimento do Google (UMP), e
+          a exibição de anúncios personalizados depende da sua escolha. Você
+          pode redefinir ou limpar o identificador de publicidade a qualquer
+          momento nas configurações do Android. Detalhes sobre esse tratamento
+          estão em
           <a href="https://policies.google.com/technologies/partner-sites"
             >políticas do Google para parceiros</a
           >.
+        </p>
+        <p>
+          O AdMob também pode escolher o anúncio entre outras redes de
+          publicidade parceiras (mediação). Hoje são a
+          <a href="https://www.facebook.com/privacy/policy/"
+            >Meta Audience Network</a
+          >
+          e a
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+            >Unity Ads</a
+          >. Quando um anúncio vem de uma delas, o SDK dessa rede, embutido no
+          aplicativo, trata os mesmos tipos de dados (identificador de
+          publicidade, informações do dispositivo e interação com o anúncio),
+          seguindo a política de privacidade dela e a escolha que você fez no
+          formulário de consentimento.
         </p>
 
         <h2>Estatísticas de uso (Google Analytics para Firebase)</h2>
@@ -134,11 +170,12 @@
         <ul>
           <li>
             <strong>Uso do aplicativo:</strong> quando ele é aberto pela
-            primeira vez e a cada uso, quais abas você visita, se a permissão de
-            Bluetooth foi concedida, quantas impressoras pareadas aparecem na
-            lista (só a quantidade, nunca os nomes dos aparelhos), a escolha da
-            impressora (o nome do modelo e se ela respondeu), se você usa o
-            Premium e se já imprimiu alguma vez.
+            primeira vez e a cada uso, quais abas você visita, a resposta ao
+            pedido de permissão de Bluetooth, quantas impressoras pareadas
+            aparecem na lista (só a quantidade, nunca os nomes dos aparelhos), a
+            escolha da impressora (o nome do modelo e se ela respondeu), se você
+            usa o Premium, o tema escolhido (claro, escuro ou o do celular) e se
+            já imprimiu alguma vez.
           </li>
           <li>
             <strong>Arquivos compartilhados com o aplicativo:</strong> o tipo
@@ -147,9 +184,11 @@
           </li>
           <li>
             <strong>Premium e ofertas:</strong> quando a tela do Premium é
-            aberta e por qual recurso, o plano escolhido e se a compra foi
-            concluída, cancelada ou deu erro (o valor pago vem da Google Play,
-            ligada ao Google Analytics), quando uma oferta do aplicativo é
+            aberta e por qual recurso, o plano escolhido, se a oferta começa com
+            teste grátis e se a compra foi concluída, cancelada ou deu erro (o
+            valor pago vem da Google Play, ligada ao Google Analytics), quando o
+            Premium é ativado, restaurado, tem a renovação cancelada ou vence,
+            quando uma oferta do aplicativo é
             exibida ou tocada e quando um aviso para atualizar o aplicativo é
             exibido, tocado ou fechado.
           </li>
@@ -164,7 +203,9 @@
             do Android), a largura do
             papel, o número de cópias e de blocos e quais tipos de bloco o
             documento tem (imagem, QR Code, código de barras, colunas, campos
-            automáticos), só como sim ou não. Quando a impressão falha, vai o
+            automáticos), só como sim ou não. Quando a impressão sai de um
+            modelo, vai qual modelo da galeria do aplicativo foi usado; dos
+            modelos criados por você, só que é um modelo próprio, nunca o nome. Quando a impressão falha, vai o
             código do erro.
           </li>
           <li>
